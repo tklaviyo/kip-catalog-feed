@@ -1,0 +1,145 @@
+[
+  {
+    "id": "KIBBLE-SALM-30",
+    "title": "Grain-Free Salmon",
+    "description": "Grain-Free Salmon",
+    "link": "https://www.site.com/product/kibble-salm-30",
+    "image_link": "https://www.site.com/images/kibble-salm-30.png",
+    "price": 79.00,
+    "categories": [
+      "fish",
+      "kibble"
+    ],
+    "inventory_quantity": 120,
+    "inventory_policy": 1
+  },
+  {
+    "id": "KIBBLE-CHKN-30",
+    "title": "Grain-Free Chicken",
+    "description": "Grain-Free Chicken",
+    "link": "https://www.site.com/product/kibble-chkn-30",
+    "image_link": "https://www.site.com/images/kibble-chkn-30.png",
+    "price": 74.00,
+    "categories": [
+      "poultry",
+      "kibble"
+    ],
+    "inventory_quantity": 85,
+    "inventory_policy": 1
+  },
+  {
+    "id": "KIBBLE-BEEF-30",
+    "title": "Grain-Free Beef",
+    "description": "Grain-Free Beef",
+    "link": "https://www.site.com/product/kibble-beef-30",
+    "image_link": "https://www.site.com/images/kibble-beef-30.png",
+    "price": 82.00,
+    "categories": [
+      "beef",
+      "kibble"
+    ],
+    "inventory_quantity": 64,
+    "inventory_policy": 1
+  },
+  {
+    "id": "KIBBLE-LAMB-30",
+    "title": "Grain-Free Lamb",
+    "description": "Grain-Free Lamb",
+    "link": "https://www.site.com/product/kibble-lamb-30",
+    "image_link": "https://www.site.com/images/kibble-lamb-30.png",
+    "price": 85.00,
+    "categories": [
+      "lamb",
+      "kibble"
+    ],
+    "inventory_quantity": 0,
+    "inventory_policy": 1
+  },
+  {
+    "id": "KIBBLE-PUPY-15",
+    "title": "Puppy Growth Chicken & Rice",
+    "description": "Puppy Growth Chicken & Rice",
+    "link": "https://www.site.com/product/kibble-pupy-15",
+    "image_link": "https://www.site.com/images/kibble-pupy-15.png",
+    "price": 49.50,
+    "categories": [
+      "poultry",
+      "kibble",
+      "puppy"
+    ],
+    "inventory_quantity": 210,
+    "inventory_policy": 1
+  },
+  {
+    "id": "WET-TUNA-12",
+    "title": "Tuna Flakes Wet Food (12 pack)",
+    "description": "Tuna Flakes Wet Food (12 pack)",
+    "link": "https://www.site.com/product/wet-tuna-12",
+    "image_link": "https://www.site.com/images/wet-tuna-12.png",
+    "price": 32.00,
+    "categories": [
+      "fish",
+      "wet-food",
+      "cat"
+    ],
+    "inventory_quantity": 150,
+    "inventory_policy": 1
+  },
+  {
+    "id": "WET-TURK-12",
+    "title": "Turkey Pate Wet Food (12 pack)",
+    "description": "Turkey Pate Wet Food (12 pack)",
+    "link": "https://www.site.com/product/wet-turk-12",
+    "image_link": "https://www.site.com/images/wet-turk-12.png",
+    "price": 30.00,
+    "categories": [
+      "poultry",
+      "wet-food",
+      "cat"
+    ],
+    "inventory_quantity": 38,
+    "inventory_policy": 1
+  },
+  {
+    "id": "TREAT-DENT-20",
+    "title": "Dental Chew Treats (20 pack)",
+    "description": "Dental Chew Treats (20 pack)",
+    "link": "https://www.site.com/product/treat-dent-20",
+    "image_link": "https://www.site.com/images/treat-dent-20.png",
+    "price": 18.95,
+    "categories": [
+      "treats",
+      "dental"
+    ],
+    "inventory_quantity": 300,
+    "inventory_policy": 1
+  },
+  {
+    "id": "TREAT-SALM-08",
+    "title": "Freeze-Dried Salmon Bites",
+    "description": "Freeze-Dried Salmon Bites",
+    "link": "https://www.site.com/product/treat-salm-08",
+    "image_link": "https://www.site.com/images/treat-salm-08.png",
+    "price": 22.50,
+    "categories": [
+      "fish",
+      "treats"
+    ],
+    "inventory_quantity": 12,
+    "inventory_policy": 1
+  },
+  {
+    "id": "SUPP-OMEGA-60",
+    "title": "Omega-3 Skin & Coat Supplement (60 chews)",
+    "description": "Omega-3 Skin & Coat Supplement (60 chews)",
+    "link": "https://www.site.com/product/supp-omega-60",
+    "image_link": "https://www.site.com/images/supp-omega-60.png",
+    "price": 39.00,
+    "categories": [
+      "supplements",
+      "fish"
+    ],
+    "inventory_quantity": 95,
+    "inventory_policy": 0
+  }
+]
